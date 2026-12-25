@@ -1,16 +1,27 @@
-## Hi there 👋
+# Sup, I'm MagnetPhillips
 
-<!--
-**MagnetPhillips/MagnetPhillips** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · German native, Italian speaker
 
-Here are some ideas to get you started:
+### Toolbox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Rust & Linux`
+- `Zig`
+- `Julia`
+- `Ruby`
+- `Dart`
+
+### Beyond code
+
+- Loves blogging
+- Weekends are for side projects and long walks
+
+### Curious about
+
+- clean code
+- CLI design
+
+### A few things about me
+
+- 📍 Based in Marseille
+- 🌱 Learning Thai and Hebrew
+- 🔭 Currently building a small CLI tool
